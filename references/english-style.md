@@ -29,6 +29,7 @@ Goal: a formal academic register that is precise, concise, and faithful to the s
 
 - Keep technical terms, variable names, abbreviations, and software / dataset names as-is.
 - Spell out a term with its abbreviation at first occurrence ("convolutional neural network (CNN)"), then use the abbreviation consistently.
+- Same abbreviation, symbol, or variable name: expand at first occurrence, then keep one spelling throughout; do not mix forms (e.g., do not switch between "CNN" and "convolutional neural network" after the first expansion).
 - Do not substitute a "better" synonym for a technical term; unify terms only when the original is clearly inconsistent and the change is linguistic, and note it in the change summary.
 
 ## 6. Structure and readability
