@@ -1,0 +1,17 @@
+{
+  "source": {
+    "s1": "The values was 4 mg/L [3]."
+  },
+  "rows": [
+    {
+      "id": "s1",
+      "text": "The values were 4 mg/L [3].",
+      "kind": "主谓一致",
+      "why": "复数主语 values 要求 were。",
+      "protect": [
+        "mg/L",
+        "[3]"
+      ]
+    }
+  ]
+}
